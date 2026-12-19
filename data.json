@@ -1,0 +1,322 @@
+{
+  "lastChecked": "2026-12-19T14:29:00+00:00",
+  "criteria": {
+    "day": "Thursday",
+    "durationMins": 90,
+    "startFrom": "17:30",
+    "startTo": "19:00",
+    "timezone": "Europe/London",
+    "privateOnly": true
+  },
+  "venues": [
+    {
+      "id": "optimum-padel",
+      "name": "Optimum Padel",
+      "url": "https://playtomic.com/clubs/optimum-padel",
+      "note": ""
+    },
+    {
+      "id": "midfield-padel-wellness-centre",
+      "name": "Midfield Padel & Wellness Centre",
+      "url": "https://playtomic.com/clubs/midfield-padel-wellness-centre",
+      "note": "No matching openings on Thu 24 or 31 Dec 2026."
+    },
+    {
+      "id": "power-padel-leeds-west",
+      "name": "Power Padel Leeds West",
+      "url": "https://playtomic.com/clubs/power-padel-leeds-west",
+      "note": "Pre-opening (opening Jan 2027). No availability released yet; Thursdays 24 Dec 2026 to 28 Jan 2027 all grey when checked."
+    }
+  ],
+  "openings": [
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Showcase C1 - Lupa",
+      "start": "17:30",
+      "durationMins": 90,
+      "priceGbp": 75
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Showcase C1 - Lupa",
+      "start": "18:00",
+      "durationMins": 90,
+      "priceGbp": 75
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Showcase C1 - Lupa",
+      "start": "18:30",
+      "durationMins": 90,
+      "priceGbp": 75
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Showcase C2 - McLaren Leeds",
+      "start": "17:30",
+      "durationMins": 90,
+      "priceGbp": 75
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Showcase C2 - McLaren Leeds",
+      "start": "18:00",
+      "durationMins": 90,
+      "priceGbp": 75
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Showcase C2 - McLaren Leeds",
+      "start": "18:30",
+      "durationMins": 90,
+      "priceGbp": 75
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 3 - Thorpe Park Hotel & Spa",
+      "start": "17:30",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 3 - Thorpe Park Hotel & Spa",
+      "start": "18:00",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 3 - Thorpe Park Hotel & Spa",
+      "start": "18:30",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 4 - Alpine Leeds",
+      "start": "17:30",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 4 - Alpine Leeds",
+      "start": "18:00",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 4 - Alpine Leeds",
+      "start": "18:30",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 5 - H2K",
+      "start": "17:30",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 5 - H2K",
+      "start": "18:00",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 5 - H2K",
+      "start": "18:30",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 6 - Lamborghini Leeds",
+      "start": "17:30",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 6 - Lamborghini Leeds",
+      "start": "18:00",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 6 - Lamborghini Leeds",
+      "start": "18:30",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 8 - Granny G's",
+      "start": "17:30",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 8 - Granny G's",
+      "start": "18:00",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 8 - Granny G's",
+      "start": "18:30",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-24",
+      "court": "Court 7 - Nuffield Health Leeds Hospital",
+      "start": "18:00",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2027-01-07",
+      "court": "Showcase C1 - Lupa",
+      "start": "17:30",
+      "durationMins": 90,
+      "priceGbp": 75
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2027-01-07",
+      "court": "Showcase C1 - Lupa",
+      "start": "18:00",
+      "durationMins": 90,
+      "priceGbp": 75
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2027-01-07",
+      "court": "Showcase C1 - Lupa",
+      "start": "18:30",
+      "durationMins": 90,
+      "priceGbp": 75
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2027-01-07",
+      "court": "Showcase C1 - Lupa",
+      "start": "19:00",
+      "durationMins": 90,
+      "priceGbp": 75
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2027-01-07",
+      "court": "Showcase C2 - McLaren Leeds",
+      "start": "17:30",
+      "durationMins": 90,
+      "priceGbp": 75
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2027-01-07",
+      "court": "Showcase C2 - McLaren Leeds",
+      "start": "18:00",
+      "durationMins": 90,
+      "priceGbp": 75
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2027-01-07",
+      "court": "Showcase C2 - McLaren Leeds",
+      "start": "18:30",
+      "durationMins": 90,
+      "priceGbp": 75
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2027-01-07",
+      "court": "Showcase C2 - McLaren Leeds",
+      "start": "19:00",
+      "durationMins": 90,
+      "priceGbp": 75
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2027-01-07",
+      "court": "Court 3 - Thorpe Park Hotel & Spa",
+      "start": "17:30",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2027-01-07",
+      "court": "Court 3 - Thorpe Park Hotel & Spa",
+      "start": "18:00",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2027-01-07",
+      "court": "Court 3 - Thorpe Park Hotel & Spa",
+      "start": "18:30",
+      "durationMins": 90,
+      "priceGbp": 60
+    },
+    {
+      "venue": "optimum-padel",
+      "date": "2027-01-07",
+      "court": "Court 3 - Thorpe Park Hotel & Spa",
+      "start": "19:00",
+      "durationMins": 90,
+      "priceGbp": 60
+    }
+  ],
+  "checkedEmpty": [
+    {
+      "venue": "optimum-padel",
+      "date": "2026-12-31",
+      "note": "No matching openings."
+    },
+    {
+      "venue": "midfield-padel-wellness-centre",
+      "date": "2026-12-24",
+      "note": "No matching openings."
+    },
+    {
+      "venue": "midfield-padel-wellness-centre",
+      "date": "2026-12-31",
+      "note": "No matching openings."
+    }
+  ]
+}

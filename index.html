@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Padel Monitor</title>
+<meta name="description" content="Thursday evening padel court openings for Tony and the lads.">
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--ink:#f1f5f9;--muted:#94a3b8;--accent:#a3e635;--line:#334155}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:20px;max-width:1200px;margin:auto}h1{margin:0 0 4px;font-size:1.8rem}.sub{color:var(--muted)}
+main{max-width:1200px;margin:auto;padding:0 20px 40px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+select,input,button{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+button{background:var(--accent);color:#1a2e05;border:0;font-weight:700;cursor:pointer}
+button.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:900px){.grid{grid-template-columns:1fr 1fr}}
+.venue{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.venue h2{margin:0 0 2px;font-size:1.2rem}.note{color:var(--muted);font-size:.9rem}
+.date{font-weight:700;margin:14px 0 6px;color:var(--accent)}
+.slot{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line);align-items:center}
+.slot a{color:var(--accent);text-decoration:none;font-weight:700;white-space:nowrap}
+.price{color:var(--muted);white-space:nowrap}.empty{color:var(--muted)}
+form.add{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}form.add input{flex:1;min-width:180px}
+footer{color:var(--muted);font-size:.9rem;margin-top:24px}
+</style>
+</head>
+<body>
+<header>
+<h1>🎾 Padel Monitor</h1>
+<div class="sub">Thursday evenings · 90-minute private courts · starts 17:30–19:00</div>
+<div class="sub" id="checked"></div>
+<div class="controls">
+<label>Date <select id="dateFilter"><option value="">All Thursdays</option></select></label>
+<label>Start <select id="startFilter"><option value="">Any start</option><option>17:30</option><option>18:00</option><option>18:30</option><option>19:00</option></select></label>
+<button id="shareBtn" type="button">Share openings</button>
+</div>
+<div class="sub" id="count"></div>
+</header>
+<main>
+<div class="grid" id="venues"></div>
+<section class="venue" style="margin-top:16px">
+<h2>Add a venue</h2>
+<div class="note">Saved on this device only. Availability for added venues is checked by Baz and added to the monitor.</div>
+<form class="add" id="addForm">
+<input id="vName" required placeholder="Venue name">
+<input id="vUrl" required type="url" placeholder="Playtomic club URL">
+<button type="submit">Add venue</button>
+</form>
+</section>
+<footer>Availability last checked as shown above and can change. Booking is on Playtomic — this page never books or holds a court. Prices are total court price, split four ways shown.</footer>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+let DATA=null;
+const fmtDate=d=>new Date(d+'T12:00:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'});
+const finish=s=>{const[h,m]=s.split(':').map(Number);const t=h*60+m+90;return String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0')};
+const money=n=>'£'+n.toFixed(2).replace(/\.00$/,'');
+function localVenues(){try{return JSON.parse(localStorage.getItem('padelVenues')||'[]')}catch(e){return[]}}
+function render(){
+ const dateF=$('#dateFilter').value,startF=$('#startFilter').value;
+ const venues=[...DATA.venues,...localVenues()];
+ let shown=0;
+ $('#venues').innerHTML=venues.map(v=>{
+  const slots=DATA.openings.filter(o=>o.venue===v.id&&(!dateF||o.date===dateF)&&(!startF||o.start===startF));
+  shown+=slots.length;
+  const dates=[...new Set(slots.map(o=>o.date))].sort();
+  let body=dates.map(d=>'<div class="date">'+fmtDate(d)+'</div>'+slots.filter(o=>o.date===d).map(o=>
+   '<div class="slot"><span>'+o.court+'<br><strong>'+o.start+'–'+finish(o.start)+'</strong> <span class="price">'+money(o.priceGbp)+' · '+money(o.priceGbp/4)+' each</span></span><a target="_blank" rel="noopener" href="'+v.url+'?date='+o.date+'">Book on Playtomic</a></div>').join('')).join('');
+  if(!slots.length)body='<p class="empty">No matching openings'+(dateF?' on '+fmtDate(dateF):'')+'.</p>';
+  const emptyNotes=(DATA.checkedEmpty||[]).filter(e=>e.venue===v.id&&(!dateF||e.date===dateF)).map(e=>'<div class="note">'+fmtDate(e.date)+': '+e.note+'</div>').join('');
+  return '<section class="venue"><h2>'+v.name+'</h2><div class="note"><a style="color:var(--accent)" target="_blank" rel="noopener" href="'+v.url+'">Playtomic club page</a></div>'+(v.note?'<p class="note">'+v.note+'</p>':'')+body+emptyNotes+'</section>';
+ }).join('');
+ $('#count').textContent=shown+' opening'+(shown===1?'':'s')+' shown';
+}
+async function load(){
+ DATA=await (await fetch('data.json')).json();
+ $('#checked').textContent='Last checked '+new Date(DATA.lastChecked).toLocaleString('en-GB',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
+ [...new Set(DATA.openings.map(o=>o.date))].sort().forEach(d=>{const o=document.createElement('option');o.value=d;o.textContent=fmtDate(d);$('#dateFilter').appendChild(o)});
+ render();
+}
+$('#dateFilter').onchange=render;$('#startFilter').onchange=render;
+$('#addForm').onsubmit=e=>{e.preventDefault();const v=localVenues();v.push({id:'local-'+Date.now(),name:$('#vName').value.trim(),url:$('#vUrl').value.trim(),note:'Added on this device — availability checked by Baz.'});localStorage.setItem('padelVenues',JSON.stringify(v));e.target.reset();render()};
+$('#shareBtn').onclick=async()=>{
+ const lines=['🎾 Thursday padel openings (90 mins, starts 17:30–19:00)'];
+ [...new Set(DATA.openings.map(o=>o.date))].sort().forEach(d=>{
+  lines.push('',fmtDate(d)+' — Optimum Padel');
+  DATA.openings.filter(o=>o.date===d).forEach(o=>lines.push(o.start+'–'+finish(o.start)+' '+o.court+' '+money(o.priceGbp)+' ('+money(o.priceGbp/4)+' each)'));
+  lines.push('Book: https://playtomic.com/clubs/optimum-padel?date='+d);
+ });
+ lines.push('',location.href);
+ const text=lines.join('\n');
+ if(navigator.share){try{await navigator.share({title:'Padel Monitor',text,url:location.href})}catch(e){}}
+ else{await navigator.clipboard.writeText(text);$('#shareBtn').textContent='Copied — paste it to the lads';setTimeout(()=>$('#shareBtn').textContent='Share openings',2500)}
+};
+load().catch(()=>{$('#venues').innerHTML='<p class="empty">Could not load openings data.</p>'});
+</script>
+</body>
+</html>
