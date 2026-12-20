@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-19T14:29:00+00:00",
+  "lastChecked": "2026-12-20T10:19:00+00:00",
   "criteria": {
     "day": "Thursday",
     "durationMins": 90,
@@ -194,14 +194,6 @@
       "date": "2026-12-24",
       "court": "Court 8 - Granny G's",
       "start": "18:30",
-      "durationMins": 90,
-      "priceGbp": 60
-    },
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Court 7 - Nuffield Health Leeds Hospital",
-      "start": "18:00",
       "durationMins": 90,
       "priceGbp": 60
     },
