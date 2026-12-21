@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-20T10:19:00+00:00",
+  "lastChecked": "2026-12-21T08:41:00+00:00",
   "criteria": {
     "day": "Thursday",
     "durationMins": 90,
@@ -19,13 +19,13 @@
       "id": "midfield-padel-wellness-centre",
       "name": "Midfield Padel & Wellness Centre",
       "url": "https://playtomic.com/clubs/midfield-padel-wellness-centre",
-      "note": "No matching openings on Thu 24 or 31 Dec 2026."
+      "note": "No matching openings on Thu 24 or 31 Dec 2026; Thu 7 Jan 2027 not yet released."
     },
     {
       "id": "power-padel-leeds-west",
       "name": "Power Padel Leeds West",
       "url": "https://playtomic.com/clubs/power-padel-leeds-west",
-      "note": "Pre-opening (opening Jan 2027). No availability released yet; Thursdays 24 Dec 2026 to 28 Jan 2027 all grey when checked."
+      "note": "Pre-opening (opening Jan 2027). No availability released yet; Thursdays 24 Dec 2026 to 4 Feb 2027 all grey when checked."
     }
   ],
   "openings": [
@@ -145,30 +145,6 @@
       "venue": "optimum-padel",
       "date": "2026-12-24",
       "court": "Court 5 - H2K",
-      "start": "18:30",
-      "durationMins": 90,
-      "priceGbp": 60
-    },
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Court 6 - Lamborghini Leeds",
-      "start": "17:30",
-      "durationMins": 90,
-      "priceGbp": 60
-    },
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Court 6 - Lamborghini Leeds",
-      "start": "18:00",
-      "durationMins": 90,
-      "priceGbp": 60
-    },
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Court 6 - Lamborghini Leeds",
       "start": "18:30",
       "durationMins": 90,
       "priceGbp": 60
