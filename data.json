@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-24T08:48:00+00:00",
+  "lastChecked": "2026-12-25T08:37:29+00:00",
   "criteria": {
     "day": "Thursday",
     "durationMins": 90,
@@ -13,119 +13,22 @@
       "id": "optimum-padel",
       "name": "Optimum Padel",
       "url": "https://playtomic.com/clubs/optimum-padel",
-      "note": "Thu 14 Jan 2027 not yet released for the evening."
+      "note": "No matching openings on Thu 31 Dec 2026 or Thu 7 or 14 Jan 2027 (evening panels offered 60 minutes only where selectable). Thu 21 Jan 2027 not yet released."
     },
     {
       "id": "midfield-padel-wellness-centre",
       "name": "Midfield Padel & Wellness Centre",
       "url": "https://playtomic.com/clubs/midfield-padel-wellness-centre",
-      "note": "No matching openings on Thu 24 or 31 Dec 2026 or Thu 7 Jan 2027 (7 Jan panels offered 60 minutes only, no selectable 90 minutes). Thu 14 Jan 2027 not yet released."
+      "note": "No matching openings on Thu 31 Dec 2026 or Thu 7 Jan 2027 (7 Jan panels offered 60 minutes only, no selectable 90 minutes). Thu 14 and 21 Jan 2027 not yet released."
     },
     {
       "id": "power-padel-leeds-west",
       "name": "Power Padel Leeds West",
       "url": "https://playtomic.com/clubs/power-padel-leeds-west",
-      "note": "Pre-opening (opening Jan 2027). No availability released yet; Thursdays 24 Dec 2026 to 14 Jan 2027 all grey when checked."
+      "note": "Pre-opening (opening Jan 2027). No availability released yet; Thursdays 31 Dec 2026 to 28 Jan 2027 all grey when checked."
     }
   ],
-  "openings": [
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Showcase C1 - Lupa",
-      "start": "17:30",
-      "durationMins": 90,
-      "priceGbp": 75
-    },
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Showcase C1 - Lupa",
-      "start": "18:00",
-      "durationMins": 90,
-      "priceGbp": 75
-    },
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Showcase C1 - Lupa",
-      "start": "18:30",
-      "durationMins": 90,
-      "priceGbp": 75
-    },
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Showcase C2 - McLaren Leeds",
-      "start": "17:30",
-      "durationMins": 90,
-      "priceGbp": 75
-    },
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Showcase C2 - McLaren Leeds",
-      "start": "18:00",
-      "durationMins": 90,
-      "priceGbp": 75
-    },
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Showcase C2 - McLaren Leeds",
-      "start": "18:30",
-      "durationMins": 90,
-      "priceGbp": 75
-    },
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Court 3 - Thorpe Park Hotel & Spa",
-      "start": "17:30",
-      "durationMins": 90,
-      "priceGbp": 60
-    },
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Court 3 - Thorpe Park Hotel & Spa",
-      "start": "18:00",
-      "durationMins": 90,
-      "priceGbp": 60
-    },
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Court 3 - Thorpe Park Hotel & Spa",
-      "start": "18:30",
-      "durationMins": 90,
-      "priceGbp": 60
-    },
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Court 4 - Alpine Leeds",
-      "start": "17:30",
-      "durationMins": 90,
-      "priceGbp": 60
-    },
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Court 4 - Alpine Leeds",
-      "start": "18:00",
-      "durationMins": 90,
-      "priceGbp": 60
-    },
-    {
-      "venue": "optimum-padel",
-      "date": "2026-12-24",
-      "court": "Court 4 - Alpine Leeds",
-      "start": "18:30",
-      "durationMins": 90,
-      "priceGbp": 60
-    }
-  ],
+  "openings": [],
   "checkedEmpty": [
     {
       "venue": "optimum-padel",
@@ -138,9 +41,9 @@
       "note": "No matching openings; panels offered 60 minutes only."
     },
     {
-      "venue": "midfield-padel-wellness-centre",
-      "date": "2026-12-24",
-      "note": "No matching openings."
+      "venue": "optimum-padel",
+      "date": "2027-01-14",
+      "note": "No matching openings; panels offered 60 minutes only."
     },
     {
       "venue": "midfield-padel-wellness-centre",
